@@ -1,0 +1,12 @@
+__pycache__/
+*.dat
+*.stl
+*.obj
+*.ply
+*.amf
+*.vrml
+*.png
+*.bmp
+*.docx
+*.pdf
+blender/
