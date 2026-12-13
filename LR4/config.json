@@ -1,0 +1,37 @@
+{
+  "input": {
+    "file_name": "DepthMap_6.dat"
+  },
+  "output": {
+    "file_name": "DepthMap_6.obj",
+    "format": "obj"
+  },
+  "reflection_model": {
+    "type": "phong_blinn",
+    "ambient": 0.15,
+    "diffuse": 0.7,
+    "specular": 0.5,
+    "shininess": 32,
+    "roughness": 0.3,
+    "fresnel_f0": 0.8
+  },
+  "light": {
+    "direction": [0.5, -0.6, 1.0],
+    "color": [1.0, 1.0, 1.0],
+    "intensity": 1.0
+  },
+  "camera": {
+    "azimuth_deg": -8.0,
+    "elevation_deg": 12.0,
+    "distance_factor": 2.2,
+    "fov_deg": 40.0
+  },
+  "material": {
+    "color": [0.72, 0.68, 0.6]
+  },
+  "canvas": {
+    "width": 960,
+    "height": 720,
+    "background": [0.12, 0.14, 0.18]
+  }
+}
